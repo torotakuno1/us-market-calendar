@@ -1,69 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "executed_at_jst": "2026-10-31T10:05:30+09:00",
-    "results_count": 7,
-    "pending_count": 0,
-    "results": [
-      {
-        "symbol": "AMZN",
-        "tier": 3,
-        "eps_verdict": "Miss",
-        "eps_surprise_pct": -5.5,
-        "price_change_pct": -1.4111,
-        "vs_implied": null
-      },
-      {
-        "symbol": "CAT",
-        "tier": 2,
-        "eps_verdict": "In-line",
-        "eps_surprise_pct": 0.6,
-        "price_change_pct": -3.8061,
-        "vs_implied": null
-      },
-      {
-        "symbol": "CVX",
-        "tier": 2,
-        "eps_verdict": "Beat",
-        "eps_surprise_pct": 7.1,
-        "price_change_pct": 1.7541,
-        "vs_implied": null
-      },
-      {
-        "symbol": "INTC",
-        "tier": 2,
-        "eps_verdict": "Beat",
-        "eps_surprise_pct": 30.1,
-        "price_change_pct": -28.5761,
-        "vs_implied": null
-      },
-      {
-        "symbol": "LLY",
-        "tier": 2,
-        "eps_verdict": "Beat",
-        "eps_surprise_pct": 13.1,
-        "price_change_pct": 3.1914,
-        "vs_implied": null
-      },
-      {
-        "symbol": "MA",
-        "tier": 2,
-        "eps_verdict": "In-line",
-        "eps_surprise_pct": -0.1,
-        "price_change_pct": 0.3634,
-        "vs_implied": null
-      },
-      {
-        "symbol": "XOM",
-        "tier": 2,
-        "eps_verdict": "Beat",
-        "eps_surprise_pct": 2.7,
-        "price_change_pct": 2.1605,
-        "vs_implied": null
-      }
-    ]
-  },
-  {
     "date": "2026-10-30",
     "executed_at_jst": "2026-11-01T09:27:54+09:00",
     "results_count": 2,
@@ -449,6 +385,13 @@
   {
     "date": "2026-11-28",
     "executed_at_jst": "2026-11-30T11:58:47+09:00",
+    "results_count": 0,
+    "pending_count": 0,
+    "results": []
+  },
+  {
+    "date": "2026-11-30",
+    "executed_at_jst": "2026-12-01T19:13:43+09:00",
     "results_count": 0,
     "pending_count": 0,
     "results": []
