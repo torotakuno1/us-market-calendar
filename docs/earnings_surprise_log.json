@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "executed_at_jst": "2026-11-14T10:51:45+09:00",
-    "results_count": 0,
-    "pending_count": 0,
-    "results": []
-  },
-  {
     "date": "2026-11-13",
     "executed_at_jst": "2026-11-15T10:20:34+09:00",
     "results_count": 0,
@@ -304,5 +297,12 @@
         "vs_implied": null
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "executed_at_jst": "2026-12-16T18:38:04+09:00",
+    "results_count": 0,
+    "pending_count": 0,
+    "results": []
   }
 ]
