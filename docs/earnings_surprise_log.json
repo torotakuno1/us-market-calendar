@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "executed_at_jst": "2026-11-20T11:40:10+09:00",
-    "results_count": 1,
-    "pending_count": 0,
-    "results": [
-      {
-        "symbol": "WMT",
-        "tier": 2,
-        "eps_verdict": "Beat",
-        "eps_surprise_pct": 1.2,
-        "price_change_pct": -1.0364,
-        "vs_implied": null
-      }
-    ]
-  },
-  {
     "date": "2026-11-19",
     "executed_at_jst": "2026-11-21T11:51:33+09:00",
     "results_count": 1,
@@ -285,6 +269,13 @@
   {
     "date": "2026-12-20",
     "executed_at_jst": "2026-12-22T11:53:46+09:00",
+    "results_count": 0,
+    "pending_count": 0,
+    "results": []
+  },
+  {
+    "date": "2026-12-21",
+    "executed_at_jst": "2026-12-23T10:48:20+09:00",
     "results_count": 0,
     "pending_count": 0,
     "results": []
