@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "executed_at_jst": "2026-12-01T19:13:43+09:00",
-    "results_count": 0,
-    "pending_count": 0,
-    "results": []
-  },
-  {
     "date": "2026-12-01",
     "executed_at_jst": "2026-12-03T02:01:58+09:00",
     "results_count": 0,
@@ -267,6 +260,13 @@
   {
     "date": "2026-12-30",
     "executed_at_jst": "2027-01-01T11:13:29+09:00",
+    "results_count": 0,
+    "pending_count": 0,
+    "results": []
+  },
+  {
+    "date": "2026-12-31",
+    "executed_at_jst": "2027-01-02T11:15:56+09:00",
     "results_count": 0,
     "pending_count": 0,
     "results": []
